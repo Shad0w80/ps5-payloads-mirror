@@ -1,1 +1,170 @@
-{}
+{
+  "BackPork_0.1.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-19"
+  },
+  "BFpilot_v0.4.4.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "CheatRunner_v0.18.1.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-19"
+  },
+  "elfldr_v0.28.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-19"
+  },
+  "etaHEN_2.5B.bin": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "ftpsrv-drakmor_1.16-ng-stable.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-19"
+  },
+  "ftpsrv_v0.23.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-19"
+  },
+  "garlic-savemgr_v2.0.6.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "klogsrv_v0.9.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-19"
+  },
+  "kstuff-lite_v1.11.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "kstuff-ng_v1.05.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "Lapy-JB-Daemon_v1.2.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "LiveShell_v1.7.0.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "nanoDNS_0.4.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "NeoEnabler_v0.8.0.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "onionHEN_v1.0.0-beta9.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "orbit-play-ps5_v0.8.1.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "PKG-Manager_v1.5.1.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "pldmgr_v0.6.6.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "PrefBar_v0.4.0.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "ps-patch-system_48007192576.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "ps4mount_v0.8.0.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "ps5-app-dumper_v2.10.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "ps5-date-time-sync_v1.0.0.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "ps5-disk-space-analyzer_v1.6.2.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "ps5-dump-forge_v0.7.0.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "ps5-exporter_v0.3.2.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "ps5-homeassistant_v0.3.0.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "ps5-linux-loader_v2.5.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "ps5-smbd_v0.3.0.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "ps5-web-browser-fullscreen_v0.1b.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "ps5-web-file-manager_v1.17.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "ps5debug-NG_1.3.3.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "PS5Save_v4.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "ps5upload_v13.1.45.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "PSWloader_v1.3.31.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "ShadowMountPlus_1.7beta12.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "shsrv_v0.20.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "WebKit-Autoloader-Installer_v0.9.0.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "websrv_v0.34.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "WelcomeHubActivator_v1.2.0.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  },
+  "zftpd_v1.7.1.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-19"
+  }
+}
