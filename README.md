@@ -7,7 +7,7 @@ This repository contains an automated mirror of useful payloads for the PlayStat
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **nexHEN** | `v1.10` | Homebrew enabler for PS4 and PS5 with toolbox, plugins and more | `2026-12-13` | [Source](https://github.com/ItsJokerZz/nexHEN/releases) | [Download](https://github.com/Shad0w80/ps5-payloads-mirror/releases/download/payloads-mirror/nexHEN_v1.10.elf) |
+| **nexHEN** | `v1.50` | Homebrew enabler for PS4 and PS5 with toolbox, plugins and more | `2026-12-25` | [Source](https://github.com/ItsJokerZz/nexHEN/releases) | [Download](https://github.com/Shad0w80/ps5-payloads-mirror/releases/download/payloads-mirror/nexHEN_v1.50.elf) |
 | **gt7patcher** | `0.41` | Patches and tweaks for Gran Turismo 7 on jailbroken PS5 | `2026-11-22` | [Source](https://github.com/jimnastic89/gt7patcher/releases) | [Download](https://github.com/Shad0w80/ps5-payloads-mirror/releases/download/payloads-mirror/gt7patcher_0.41.elf) |
 <!-- PAYLOADS_END -->
 
